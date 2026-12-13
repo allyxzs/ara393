@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220">
+<rect width="820" height="220" fill="#f2ede0"/>
+<rect x="14" y="14" width="792" height="192" fill="none" stroke="#173a4d" stroke-width="2"/>
+<rect x="22" y="22" width="776" height="176" fill="none" stroke="#8a7f63" stroke-width="1"/>
+<text x="520" y="46" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="4" fill="#a63d2f">CANAL DE NAVEGAÇÃO · QUEBRA-MAR 393</text>
+<text x="235" y="86" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#173a4d">ARA 393</text>
+<text x="235" y="116" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#22251f">Sólitons em Hare</text>
+<text x="235" y="142" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#2e6b62">A onda que não se desfaz</text>
+<rect x="36" y="148" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="64" y="148" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="92" y="148" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="120" y="148" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="42" y="128" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="70" y="128" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="98" y="128" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="126" y="128" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="48" y="108" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="76" y="108" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="104" y="108" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="132" y="108" width="26" height="17" fill="#6b6a60" stroke="#3d3c35" stroke-width="1"/>
+<rect x="118" y="66" width="16" height="44" fill="#f7f3e8" stroke="#173a4d" stroke-width="2"/>
+<rect x="118" y="80" width="16" height="9" fill="#a63d2f"/>
+<rect x="118" y="96" width="16" height="9" fill="#a63d2f"/>
+<polygon points="112,66 140,66 126,50" fill="#173a4d"/>
+<circle cx="126" cy="60" r="4" fill="#b3542e"/>
+<line x1="394" y1="168" x2="394" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="407" y1="166" x2="407" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="420" y1="163" x2="420" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="432" y1="158" x2="432" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="445" y1="152" x2="445" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="458" y1="143" x2="458" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="471" y1="131" x2="471" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="484" y1="118" x2="484" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="496" y1="106" x2="496" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="509" y1="97" x2="509" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="522" y1="94" x2="522" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="535" y1="99" x2="535" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="548" y1="109" x2="548" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="560" y1="122" x2="560" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="573" y1="135" x2="573" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="586" y1="146" x2="586" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="599" y1="154" x2="599" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="612" y1="160" x2="612" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="624" y1="164" x2="624" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="637" y1="167" x2="637" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<line x1="650" y1="169" x2="650" y2="168" stroke="#2e6b62" stroke-width="1"/>
+<polyline points="330.0,167.6 333.2,167.5 336.4,167.4 339.6,167.4 342.8,167.3 346.0,167.2 349.2,167.1 352.4,167.0 355.6,166.9 358.8,166.8 362.0,166.7 365.2,166.5 368.4,166.3 371.6,166.2 374.8,165.9 378.0,165.7 381.2,165.4 384.4,165.1 387.6,164.8 390.8,164.5 394.0,164.1 397.2,163.6 400.4,163.1 403.6,162.6 406.8,162.0 410.0,161.3 413.2,160.5 416.4,159.7 419.6,158.8 422.8,157.8 426.0,156.7 429.2,155.5 432.4,154.2 435.6,152.7 438.8,151.1 442.0,149.4 445.2,147.6 448.4,145.5 451.6,143.4 454.8,141.0 458.0,138.6 461.2,135.9 464.4,133.1 467.6,130.2 470.8,127.2 474.0,124.0 477.2,120.8 480.4,117.5 483.6,114.1 486.8,110.9 490.0,107.6 493.2,104.5 496.4,101.6 499.6,98.9 502.8,96.5 506.0,94.4 509.2,92.6 512.4,91.3 515.6,90.4 518.8,90.0 522.0,90.1 525.2,90.6 528.4,91.6 531.6,93.0 534.8,94.9 538.0,97.1 541.2,99.6 544.4,102.3 547.6,105.3 550.8,108.4 554.0,111.7 557.2,115.0 560.4,118.3 563.6,121.6 566.8,124.8 570.0,127.9 573.2,131.0 576.4,133.8 579.6,136.6 582.8,139.2 586.0,141.6 589.2,143.9 592.4,146.1 595.6,148.0 598.8,149.9 602.0,151.5 605.2,153.1 608.4,154.5 611.6,155.8 614.8,157.0 618.0,158.1 621.2,159.0 624.4,159.9 627.6,160.7 630.8,161.5 634.0,162.1 637.2,162.7 640.4,163.2 643.6,163.7 646.8,164.2 650.0,164.6 653.2,164.9 656.4,165.2 659.6,165.5 662.8,165.8 666.0,166.0 669.2,166.2 672.4,166.4 675.6,166.6 678.8,166.7 682.0,166.8 685.2,167.0 688.4,167.1 691.6,167.2 694.8,167.3 698.0,167.3 701.2,167.4 704.4,167.5 707.6,167.5 710.8,167.6 714.0,167.6" fill="none" stroke="#173a4d" stroke-width="3"/>
+<line x1="300" y1="168" x2="760" y2="168" stroke="#173a4d" stroke-width="2"/>
+<line x1="300" y1="178" x2="760" y2="178" stroke="#2e6b62" stroke-width="1" stroke-dasharray="14 10"/>
+<line x1="300" y1="188" x2="760" y2="188" stroke="#2e6b62" stroke-width="1" stroke-dasharray="10 12"/>
+<polygon points="300,156 291,172 309,172" fill="#a63d2f"/><line x1="300" y1="156" x2="300" y2="142" stroke="#a63d2f" stroke-width="2"/>
+<polygon points="700,156 691,172 709,172" fill="#a63d2f"/><line x1="700" y1="156" x2="700" y2="142" stroke="#a63d2f" stroke-width="2"/>
+<text x="520" y="206" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a4a44">u = A·sech²(k(x − c·t)), c = A/3</text>
+</svg>
