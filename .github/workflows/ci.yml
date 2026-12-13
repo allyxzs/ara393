@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar a cadeia Hare oficial (QBE + harec + hare)
+        run: |
+          PREFIX="$HOME/hare-ara393/prefix"
+          mkdir -p "$PREFIX/bin" /tmp/hare-build
+          cd /tmp/hare-build
+          curl -sL -o qbe.tar.xz https://c9x.me/compile/release/qbe-1.2.tar.xz
+          curl -sL -o harec.tar.gz https://git.sr.ht/~sircmpwn/harec/archive/0.26.3.tar.gz
+          curl -sL -o hare.tar.gz https://git.sr.ht/~sircmpwn/hare/archive/0.26.3.tar.gz
+          tar xf qbe.tar.xz && tar xzf harec.tar.gz && tar xzf hare.tar.gz
+          make -C qbe-1.2 -j4
+          make -C qbe-1.2 install PREFIX="$PREFIX"
+          export PATH="$PREFIX/bin:$PATH"
+          cd harec-0.26.3
+          cp configs/linux.mk config.mk
+          sed -i "s|^PREFIX = .*|PREFIX = $PREFIX|" config.mk
+          make -j4 && make install
+          cd ../hare-0.26.3
+          cp configs/linux.mk config.mk
+          sed -i "s|^PREFIX = .*|PREFIX = $PREFIX|" config.mk
+          sed -i "s|^SCDOC = .*|SCDOC = true|" config.mk
+          make && make install
+          "$PREFIX/bin/hare" version
+      - name: Testes
+        run: |
+          chmod +x bin/ara393
+          ./bin/ara393 --version
+          sh tests/testes.sh
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara393 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
