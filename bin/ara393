@@ -1,0 +1,35 @@
+#!/bin/sh
+# ARA 393 — Sólitons em Hare.
+# Localiza a cadeia Hare (hare + harec + qbe): $HARE_PREFIX,
+# ~/hare-ara393/prefix, ./hare-prefix ou "hare" do PATH.
+# Compila o núcleo (src/main.ha) para build/ara393 quando preciso
+# e executa o binário nativo.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ -n "${HARE_PREFIX:-}" ] && [ -x "$HARE_PREFIX/bin/hare" ]; then
+    PREFIX=$HARE_PREFIX
+elif [ -n "${HOME:-}" ] && [ -x "$HOME/hare-ara393/prefix/bin/hare" ]; then
+    PREFIX=$HOME/hare-ara393/prefix
+elif [ -x /home/hatch/hare-ara393/prefix/bin/hare ]; then
+    PREFIX=/home/hatch/hare-ara393/prefix
+elif [ -x "$DIR/hare-prefix/bin/hare" ]; then
+    PREFIX=$DIR/hare-prefix
+else
+    PREFIX=
+fi
+BIN=$DIR/build/ara393
+if [ ! -x "$BIN" ] || [ "$DIR/src/main.ha" -nt "$BIN" ]; then
+    mkdir -p "$DIR/build/cache"
+    if [ -n "$PREFIX" ]; then
+        PATH=$PREFIX/bin:/usr/bin:/bin
+        HAREC=$PREFIX/bin/harec
+        QBE=$PREFIX/bin/qbe
+        export PATH HAREC QBE
+        HARE=$PREFIX/bin/hare
+    else
+        HARE=hare
+    fi
+    HARECACHE=$DIR/build/cache "$HARE" build -o "$BIN.tmp" "$DIR/src"
+    mv "$BIN.tmp" "$BIN"
+fi
+exec "$BIN" "$@"
